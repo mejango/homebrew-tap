@@ -5,21 +5,21 @@
 class Croptop < Formula
   desc "Publish websites peer to peer"
   homepage "https://crop.top"
-  version "0.13.19"
+  version "0.13.20"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mejango/croptop/releases/download/v0.13.19/croptop_0.13.19_darwin_amd64.tar.gz"
-      sha256 "45d90c0e2b723a6e8c238a07d01716e7025799b660af3541c53ca81fd3c7c4ce"
+      url "https://github.com/mejango/croptop/releases/download/v0.13.20/croptop_0.13.20_darwin_amd64.tar.gz"
+      sha256 "292d062c4cfe3b146a56b6a76a918e6cc0a0de94d8b0c76a161eb24519653ea2"
 
       define_method(:install) do
         bin.install "croptop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mejango/croptop/releases/download/v0.13.19/croptop_0.13.19_darwin_arm64.tar.gz"
-      sha256 "b1adfba8ef6767181854a16e08493dd52f08b1598308edd0f818fb986456189e"
+      url "https://github.com/mejango/croptop/releases/download/v0.13.20/croptop_0.13.20_darwin_arm64.tar.gz"
+      sha256 "9623f1e178b0a01da7169b25e9546eb22732850528b02f3b08f2f2c6b0fb81fe"
 
       define_method(:install) do
         bin.install "croptop"
@@ -29,15 +29,15 @@ class Croptop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mejango/croptop/releases/download/v0.13.19/croptop_0.13.19_linux_amd64.tar.gz"
-      sha256 "6c56110206b586f5b7856d477f23a3cfdfee8587fd8324ac10ecafa4529ca204"
+      url "https://github.com/mejango/croptop/releases/download/v0.13.20/croptop_0.13.20_linux_amd64.tar.gz"
+      sha256 "ab64f4ffcf4b9367551e25961c998fd083af69a5a6f9564802f3b6686422bb29"
       define_method(:install) do
         bin.install "croptop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mejango/croptop/releases/download/v0.13.19/croptop_0.13.19_linux_arm64.tar.gz"
-      sha256 "64ea2575a13cffc1704c48d215348f43c88fc5a0434db868bc3010395879a13e"
+      url "https://github.com/mejango/croptop/releases/download/v0.13.20/croptop_0.13.20_linux_arm64.tar.gz"
+      sha256 "114bfa0ab666ec4767fc9ffb1208c7eb1a03f8c497b69b969bd65a18338afcff"
       define_method(:install) do
         bin.install "croptop"
       end
